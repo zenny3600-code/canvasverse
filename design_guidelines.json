@@ -1,0 +1,257 @@
+{
+  "project_name": "CanvasVerse",
+  "app_archetype": "Warm Editorial-meets-Dark Studio (Archetype 5 / Moody Classic Art Atelier)",
+  "target_audience": "Poets, Shayars, Indie Songwriters, BCA Minor Project Evaluators, Reel & Short Creators (English/Hindi/Hinglish)",
+  "color_strategy": {
+    "palette_notes": "Deep charcoal slate canvas (#0E1117 / #161B22) with rich warm antique parchment (#F5EFE6) and burnished gold/amber highlights (#D4AF37 / #E5A93C). Accents of terracotta ochre (#C86D51) and deep verdigris (#2E6B65) for painting era vibes. Zero vibrating neons, zero generic SaaS blues.",
+    "surfaces": [
+      {
+        "name": "page_canvas",
+        "kind": "solid",
+        "bg": "#0D1117",
+        "on_bg": "#F5EFE6",
+        "on_bg_muted": "#A8B2C1",
+        "roles": {
+          "link": "#E5A93C",
+          "error": "#F87171",
+          "success": "#34D399"
+        }
+      },
+      {
+        "name": "studio_panel",
+        "kind": "solid",
+        "bg": "#161B22",
+        "on_bg": "#F5EFE6",
+        "on_bg_muted": "#9BA3AF",
+        "roles": {
+          "border": "#28303E",
+          "accent_gold": "#D4AF37",
+          "accent_amber": "#E5A93C"
+        }
+      },
+      {
+        "name": "editor_card",
+        "kind": "solid",
+        "bg": "#1C222D",
+        "on_bg": "#FAF7F2",
+        "on_bg_muted": "#8F9CAE",
+        "roles": {
+          "rhyme_highlight_1": "#3B2D54",
+          "rhyme_highlight_2": "#1E3A4B",
+          "rhyme_highlight_3": "#4A3525"
+        }
+      },
+      {
+        "name": "storyboard_hook_card",
+        "kind": "solid",
+        "bg": "#1B222E",
+        "on_bg": "#F7F3EB",
+        "on_bg_muted": "#9CA8BA"
+      },
+      {
+        "name": "storyboard_build_card",
+        "kind": "solid",
+        "bg": "#1E2533",
+        "on_bg": "#F7F3EB",
+        "on_bg_muted": "#9CA8BA"
+      },
+      {
+        "name": "storyboard_climax_card",
+        "kind": "solid",
+        "bg": "#222B3B",
+        "on_bg": "#F7F3EB",
+        "on_bg_muted": "#9CA8BA"
+      },
+      {
+        "name": "hero_banner",
+        "kind": "image",
+        "contrast_against": "#10141D",
+        "guarantee": "scrim: linear-gradient(to right, rgba(13,17,23,0.92) 0%, rgba(13,17,23,0.82) 50%, rgba(13,17,23,0.65) 100%)",
+        "on_bg": "#FFF9EE",
+        "on_bg_muted": "#CBD5E1",
+        "roles": {
+          "link": "#FBBF24",
+          "badge": "#D4AF37"
+        }
+      },
+      {
+        "name": "badge_gold",
+        "kind": "solid",
+        "bg": "#2A2415",
+        "on_bg": "#FDE68A",
+        "on_bg_muted": "#D4AF37"
+      },
+      {
+        "name": "badge_mood",
+        "kind": "solid",
+        "bg": "#1F2D3D",
+        "on_bg": "#BAE6FD",
+        "on_bg_muted": "#7DD3FC"
+      },
+      {
+        "name": "modal_overlay",
+        "kind": "solid",
+        "bg": "#161B24",
+        "on_bg": "#F7F3EB",
+        "on_bg_muted": "#94A3B8"
+      }
+    ],
+    "accent": "#D4AF37",
+    "on_accent": "#0D1117"
+  },
+  "typography": {
+    "font_heading": "'Playfair Display Variable', Georgia, 'Noto Serif Devanagari', serif",
+    "font_body": "'DM Sans Variable', system-ui, -apple-system, sans-serif",
+    "font_mono": "'JetBrains Mono Variable', monospace",
+    "scale_px": {
+      "display": 52,
+      "h1": 42,
+      "h2": 32,
+      "h3": 22,
+      "h4": 18,
+      "body": 16,
+      "caption": 14
+    },
+    "pairing_philosophy": "Classic Old-World Romantic Serif (Playfair Display) for poetic Shayri, verse display and cinematic titles; crisp, high-legibility geometric sans (DM Sans) for studio controls, confidence meters, and timecodes; precision JetBrains Mono for BPM, musical keys, hex swatches, and prompt tags. Full native Devanagari rendering supported.",
+    "rules": [
+      "No generic Inter for headings",
+      "Headlines > 32px use tracking-tight or tracking-tighter",
+      "Card titles and metadata overlines use uppercase tracking-[0.18em] text-xs font-mono",
+      "Body copy line-height relaxed for poetry rhythm readability"
+    ]
+  },
+  "entry_surfaces": {
+    "/": "split hero — brand atelier positioning + sample verse picker left, live painting preview reel & audio storyboard right",
+    "/studio": "split-pane studio workspace — poetry input & rhyme cadence analyzer left, AI painting storyboard + palette + music score right",
+    "/library": "curated gallery grid — filterable reel briefs by mood (Ishq/Melancholy/Sufi/Rage/Nostalgia) and language tags",
+    "/login": "branded split login — atelier aesthetic quote panel left, email & Google sign-in form right",
+    "/register": "branded split register — creator tier benefits panel left, onboarding signup form right"
+  },
+  "layout_and_grids": {
+    "philosophy": "Asymmetric atelier workbench with dual-mode focus: Composer Pane vs Visual Direction Board.",
+    "studio_layout": "Base grid md:grid-cols-12 gap-6 p-4 md:p-8 max-w-7xl mx-auto. Left editor col-span-12 lg:col-span-5 flex flex-col gap-5; Right studio results col-span-12 lg:col-span-7 flex flex-col gap-6.",
+    "storyboard_grid": "3-card chronological reel timeline (Hook 0-3s, Build 3-10s, Climax 10-15s) arranged in responsive grid-cols-1 md:grid-cols-3 gap-4. Each card displays painting preview thumbnail, art style badge, camera pan cue, prompt generator block, and quick-copy action.",
+    "music_palette_row": "Dense 2-column widget bar: 5-swatch interactive hex palette on left (with one-click hex copy) + Music direction card on right (BPM gauge, musical key signature, emotional sonic textures)."
+  },
+  "image_urls": [
+    {
+      "category": "hero_background",
+      "image_url": "https://images.unsplash.com/photo-1514195037031-83d60ed3b448?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwzfHxjbGFzc2ljJTIwYXJ0JTIwZ2FsbGVyeSUyMHN0dWRpb3xlbnwwfHx8fDE3OTc5Mzg4OTZ8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Atmospheric art studio with classic easels and paintings in warm ambient light. Use as hero background with dark scrim."
+    },
+    {
+      "category": "oil_painting_portrait_dark",
+      "image_url": "https://images.unsplash.com/photo-1775309678887-811b74496530?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwxfHxvaWwlMjBwYWludGluZyUyMHBvcnRyYWl0JTIwZGFya3xlbnwwfHx8fDE3OTc5Mzg4OTZ8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Romantic Chiaroscuro oil painting portrait with deep shadows and warm candlelight glow. Used for Climax 10-15s & Romantic / Viraha verses."
+    },
+    {
+      "category": "vintage_watercolor_landscape",
+      "image_url": "https://images.unsplash.com/photo-1683143726497-a097780bab5a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwzfHx2aW50YWdlJTIwd2F0ZXJjb2xvciUyMGxhbmRzY2FwZXxlbnwwfHx8fDE3OTc5Mzg4OTZ8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Vintage earthy watercolor landscape with rolling hills and warm sepia undertones. Used for Hook 0-3s & Nostalgic / Sufi verses."
+    },
+    {
+      "category": "impasto_nocturne_portrait",
+      "image_url": "https://images.unsplash.com/photo-1748200100018-e64a502ef236?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwyfHxvaWwlMjBwYWludGluZyUyMHBvcnRyYWl0JTIwZGFya3xlbnwwfHx8fDE3OTc5Mzg4OTZ8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Expressive impasto textured dark painting with heavy brushstrokes. Used for Build 3-10s & Melancholy / Intense verses."
+    },
+    {
+      "category": "atelier_gallery_wall",
+      "image_url": "https://images.unsplash.com/photo-1554907984-15263bfd63bd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwxfHxjbGFzc2ljJTIwYXJ0JTIwZ2FsbGVyeSUyMHN0dWRpb3xlbnwwfHx8fDE3OTc5Mzg4OTZ8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Gilded classical art frames mounted on a deep crimson wall. Used in Library header and How-It-Works modal banner."
+    }
+  ],
+  "motion": {
+    "transitions": "transition-colors duration-200 ease-out, transition-transform 0.2s ease-out, transition-opacity 0.25s ease-out",
+    "micro_interactions": [
+      "Hovering over storyboard cards yields gentle scale-up (scale-[1.015]) and border-amber-500/40 glow highlight",
+      "Clicking hex swatch chips copies color with quick haptic visual flash badge 'Copied #HEX'",
+      "BPM audio wave pulsing indicator simulating reel tempo",
+      "Confidence score progress bars smoothly animate from 0% to target percentage on verse analysis",
+      "Rhyme scheme badges light up with matching pair colors on text hover"
+    ],
+    "reduced_motion": "Wrap custom motion in motion.div with prefers-reduced-motion checks and fallback instant state updates."
+  },
+  "accessibility": {
+    "contrast_compliance": "All normal text tokens maintain >= 4.5:1 APCA/WCAG ratio against dark slate backgrounds. Gold accents (#E5A93C, #D4AF37) used strictly with high-contrast text and dark chip backing.",
+    "keyboard_navigation": "All modal triggers, sample verse tabs, swatch buttons, and prompt copiers are accessible via Tab/Enter/Space.",
+    "aria_standards": "BPM meters, confidence bars, and language switchers carry explicit aria-label and role='progressbar'/'region' attributes.",
+    "testing_attributes": "All buttons, inputs, tabs, export actions, and feedback triggers MUST include descriptive data-testid attributes (e.g. data-testid='verse-editor-textarea', data-testid='analyze-verse-button', data-testid='copy-hook-prompt-btn', data-testid='export-brief-markdown')."
+  },
+  "key_components_to_build": [
+    {
+      "name": "StudioEditor",
+      "path": "frontend/src/components/studio/StudioEditor.tsx",
+      "description": "Textarea with live line/word metrics, sample verse quick-loader (Mirza Ghalib Hindi/Urdu, Gulzar Hinglish, John Keats English Romantic, Kabir Couplets), language selector, and rhyme highlighter toggle."
+    },
+    {
+      "name": "MoodAnalysisCard",
+      "path": "frontend/src/components/studio/MoodAnalysisCard.tsx",
+      "description": "Primary & secondary mood indicators (e.g., Viraha / Melancholy 88%, Romantic / Ishq 65%), poetic cadence breakdown, detected rhyme pattern (AABB / ABAB / Free Verse), and imagery token cloud."
+    },
+    {
+      "name": "MusicDirectionCard",
+      "path": "frontend/src/components/studio/MusicDirectionCard.tsx",
+      "description": "Suggested Reel BPM slider/display (e.g., 78-85 BPM Lofi Sarod / Acoustic Viola), key & scale signature (e.g., D Minor / Raag Yaman hint), and sonic texture tags."
+    },
+    {
+      "name": "StoryboardReelGrid",
+      "path": "frontend/src/components/studio/StoryboardReelGrid.tsx",
+      "description": "3-card chronological timeline (Hook 0-3s, Build 3-10s, Climax 10-15s) with painting style selector (Oil Painting, Impasto Nocturne, Vintage Watercolor, Romantic Chiaroscuro), prompt output, camera transition cue, and thumbnail preview."
+    },
+    {
+      "name": "PaletteSwatchBar",
+      "path": "frontend/src/components/studio/PaletteSwatchBar.tsx",
+      "description": "5-color extracted swatch bar with hex codes, color names (e.g., Vintage Ochre, Midnight Prussian, Burnt Sienna), and one-click copy."
+    },
+    {
+      "name": "ExportBriefModal",
+      "path": "frontend/src/components/studio/ExportBriefModal.tsx",
+      "description": "Clean export modal providing one-click JSON and Markdown copy for Instagram Reel / YouTube Shorts creator workflow."
+    },
+    {
+      "name": "HowItWorksModal",
+      "path": "frontend/src/components/studio/HowItWorksModal.tsx",
+      "description": "Explains the NLP cadence analyzer, mood mapping algorithm, and classical art prompt engineering rules suitable for BCA 5th sem presentation."
+    },
+    {
+      "name": "SavedLibraryView",
+      "path": "frontend/src/pages/Library.tsx",
+      "description": "Saved verse reel briefs gallery with search, mood filters, and direct reload into studio editor."
+    }
+  ],
+  "sample_verses_seed": [
+    {
+      "title": "Hazaron Khwahishen Aisi (Mirza Ghalib)",
+      "language": "Hindi/Urdu",
+      "text": "हज़ारों ख़्वाहिशें ऐसी कि हर ख़्वाहिश पे दम निकले\nबहुत निकले मिरे अरमान लेकिन फिर भी कम निकले\nनिकलना ख़ुल्द से आदम का सुनते आए हैं लेकिन\nबहुत बे-आबरू होकर तिरे कूचे से हम निकले",
+      "mood_primary": "Nostalgia & Melancholy",
+      "style": "Romantic Chiaroscuro",
+      "bpm": "72-78 BPM (Acoustic Sarangi & Soft Piano)"
+    },
+    {
+      "title": "Aankhon Mein Jal Raha Hai (Gulzar)",
+      "language": "Hinglish / Hindi",
+      "text": "Aankhon mein jal raha hai kyu dhuwan sa sham se\nShayad kisi ne yaad kiya hoga naam se\nEk khwab tha jo ret pe thehra na der tak\nBikhra hai ab wahi meri har ek aam se",
+      "mood_primary": "Viraha & Poetic Solitude",
+      "style": "Impasto Nocturne",
+      "bpm": "80-86 BPM (Lofi Rainy Guitar)"
+    },
+    {
+      "title": "Bright Star (John Keats)",
+      "language": "English",
+      "text": "Bright star, would I were stedfast as thou art\nNot in lone splendour hung aloft the night\nAnd watching, with eternal lids apart\nLike nature's patient, sleepless Eremite",
+      "mood_primary": "Cosmic Yearning & Romance",
+      "style": "Vintage Watercolor",
+      "bpm": "68-74 BPM (Cinematic Ambient Strings)"
+    }
+  ],
+  "instructions_to_main_agent": [
+    "Retheme frontend/src/index.css to import '@fontsource-variable/playfair-display' for headings and '@fontsource-variable/dm-sans' for body, with '@fontsource-variable/jetbrains-mono' for technical data.",
+    "Include dark class on html by default in frontend/index.html to embody the dark classic art studio aesthetic.",
+    "Implement the FastAPI backend with comprehensive NLP rule-based + lexical mood/rhyme/cadence analysis and seed data containing 6+ rich Shayri and poem samples across Hindi, Urdu (Devanagari), Hinglish, and English.",
+    "Provide AI-generated visual preview thumbnail fallback cards with pre-selected curated art images for instant, polished reel mockups.",
+    "Add 'data-testid' to every interactive button, input, tab, card, and modal trigger.",
+    "Ensure Hindi/Devanagari text renders crisply with font-serif/font-sans fallbacks and adequate line spacing.",
+    "Include full Export Brief (Markdown + JSON) and Copy All Prompts workflows for high project evaluator appeal."
+  ]
+}
